@@ -7,6 +7,7 @@
 | | |
 | :--- | :--- |
 | [**onyx**](https://github.com/onyx-dot-app/onyx)&nbsp;`32k★` | Found why Mistral models broke on every tool call. Adopted by the maintainers and shipped in [#13539](https://github.com/onyx-dot-app/onyx/pull/13539) |
+| [**GitNexus**](https://github.com/abhigyanpatwari/GitNexus)&nbsp;`49k★` | Absolute consumer URLs keep their `{var}` templates through normalization, so cross-service links match the provider path · merged [#4311](https://github.com/abhigyanpatwari/GitNexus/pull/4311) |
 | [**django&#8209;ninja**](https://github.com/vitalik/django-ninja)&nbsp;`9k★` | `create_schema` no longer crashes on models with a ForeignObject reverse relation · merged [#1746](https://github.com/vitalik/django-ninja/pull/1746) |
 | [**django&#8209;ninja**](https://github.com/vitalik/django-ninja)&nbsp;`9k★` | `ModelSchema` applies `alias_generator` to foreign key fields · in review [#1747](https://github.com/vitalik/django-ninja/pull/1747) |
 | [**onyx**](https://github.com/onyx-dot-app/onyx)&nbsp;`32k★` | IMAP: one unusual header no longer ends a whole indexing run · in review [#15675](https://github.com/onyx-dot-app/onyx/pull/15675) |
